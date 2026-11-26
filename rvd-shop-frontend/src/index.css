@@ -1,0 +1,67 @@
+/* Заменил стандартные цвета */
+:root {
+  --my-orange: #D97706;
+  --my-orange-hover: #B45309;
+  --my-yellow: #FEF3C7;
+  --my-gray-dark: #374151;
+  --my-gray-light: #F3F4F6;
+  --my-gray-middle: #929394;
+}
+
+.bg-primary { background-color: var(--my-orange) !important; }
+.bg-dark { background-color: var(--my-gray-dark) !important; }
+.bg-light { background-color: var(--my-gray-light) !important; }
+
+.text-primary { color: var(--my-orange) !important; }
+
+.text-muted { color: var(--my-gray-middle) !important;}
+
+/* для основных кнопок */
+.btn-primary {
+  background-color: var(--my-orange) !important;
+  border-color: var(--my-orange) !important;
+  color: #fff !important;
+}
+.btn-primary:hover, .btn-primary:focus {
+  background-color: var(--my-orange-hover) !important;
+  border-color: var(--my-orange-hover) !important;
+}
+
+.btn-outline-primary {
+  color: var(--my-orange) !important;
+  border-color: var(--my-orange) !important;
+}
+.btn-outline-primary:hover {
+  background-color: var(--my-orange) !important;
+  color: #fff !important;
+}
+
+/* Кнопка на главном баннере */
+.btn-light {
+  background-color: var(--my-yellow) !important;
+  border-color: var(--my-yellow) !important;
+  color: var(--my-orange-hover) !important;
+  font-weight: 500;
+}
+.btn-light:hover {
+  background-color: #FDE68A !important; 
+}
+
+/* Базовые стили */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1F2937;
+}
+
+/* Анимки для картточек */
+.card img {
+  transition: transform 0.3s ease;
+}
+.card:hover img {
+  transform: scale(1.03);
+}
+
+.card {
+  overflow: hidden;
+}
